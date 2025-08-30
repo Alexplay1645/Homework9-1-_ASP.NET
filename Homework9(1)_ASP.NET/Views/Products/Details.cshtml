@@ -1,0 +1,13 @@
+﻿@model Classwork9_1_ASP.NET.Models.Product
+@using Classwork9_1_ASP.NET.HtmlHelpers
+
+<div style="width: 300px; margin: 40px auto; text-align:center; border:1px solid #ddd; padding:20px; border-radius:10px;">
+    <img src="~/images/iphone15.jpg" alt="@Model.Name" style="width:100%; border-radius:8px;" />
+    <h3>@Model.Name</h3>
+    <div>
+        @Html.StarRating(Model.Rating)
+    </div>
+    <p style="color:blue; font-weight:bold; font-size:18px;">$@Model.Price</p>
+    <p style="color:black; font-size:16px; margin:10px 0;">Color: Black</p>
+    <a href="#" style="display:inline-block; padding:10px 20px; background:green; color:white; text-decoration:none; border-radius:5px;">Buy Now</a>
+</div>
